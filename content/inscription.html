@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+   <meta charset="UTF-8">
+   <title>Inscription</title>
+   <link rel="stylesheet" href="../style/style.css">
+   <link rel="stylesheet" href="../style/auth.css">
+</head>
+
+<body class="page-inscription">
+  <header class="site-header">
+     <div class="logo">
+       <a href="inscription.html">SHEINDZ</a>
+     </div>
+    </header>
+  <section class="inscription-section">
+    <div class="inscription-bg"></div>
+    <div class="inscription-container">
+      
+      <!-- Texte gauche -->
+      <div class="inscription-left">
+        <h1>Boutique SHEINDZ</h1>
+        <p>Explorez votre style et rejoignez notre communauté.</p>
+      </div>
+
+      <!-- Formulaire droite -->
+      <div class="inscription-form">
+          <h2>Créer un compte</h2>
+          <form id="formInscription">
+          <input type="text" id="nom" placeholder="Nom" required>
+          <input type="text" id="prenom" placeholder="Prénom" required>
+          <input type="email" id="email" placeholder="Email" required>
+          <input type="password" id="password" placeholder="Mot de passe" required>
+          <input type="password" id="confirm" placeholder="Confirmer mot de passe" required>
+          <button type="submit" class="btn">S'inscrire</button>
+          </form>
+          <p id="message"></p>
+
+         <!-- Texte connexion -->
+        <p class="login-link">Vous avez déjà un compte ? <a href="login.html">Connectez-vous</a></p>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="../javascript/script.js" defer></script>
+</body>
+</html>
